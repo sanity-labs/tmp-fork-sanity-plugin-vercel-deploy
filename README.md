@@ -26,7 +26,7 @@ yarn add sanity-plugin-vercel-deploy
 npm i sanity-plugin-vercel-deploy
 ```
 
-> **Warning** <br />This is a **Sanity Studio V3** plugin. For the V2 version, please refer to the [studio-v2 branch](https://github.com/ndimatteo/sanity-plugin-vercel-deploy/tree/studio-v2).
+> **Warning** <br />This is a **Sanity Studio V6 and V7** plugin. For Studio V3, use version 4. For the V2 version, please refer to the [studio-v2 branch](https://github.com/ndimatteo/sanity-plugin-vercel-deploy/tree/studio-v2).
 
 <br />
 

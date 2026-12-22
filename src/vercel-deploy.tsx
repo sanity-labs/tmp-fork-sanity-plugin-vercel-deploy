@@ -17,7 +17,8 @@ import {
 } from '@sanity/ui'
 import { buildTheme } from '@sanity/ui/theme'
 import { BoltIcon, CogIcon } from '@sanity/icons'
-import { FormField, useColorSchemeValue } from 'sanity'
+import { useColorSchemeValue } from 'sanity'
+import { FormField } from 'sanity/_dangerously_use_private_internals_that_do_not_follow_semver/lazy'
 
 import { useClient } from './hook/useClient'
 import { useClientSubscription } from './hook/useClientSubscription'
@@ -533,6 +534,7 @@ const VercelDeploy = ({ tool }: VercelDeployProps) => {
                   </Card>
 
                   <FormField
+                    path={['accessToken']}
                     title={
                       accessToken
                         ? 'New Vercel Access Token'
